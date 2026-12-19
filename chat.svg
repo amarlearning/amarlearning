@@ -326,8 +326,8 @@
 
   <!-- Have a great... -->
   <g transform="translate(16, 278)" class="msg-6">
-    <rect width="220" height="40" rx="18" class="bubble" />
+    <rect width="245" height="40" rx="18" class="bubble" />
     <path d="M 0,22 C -3,25 -7,32 -7,40 C -3,40 6,40 18,40 A 18,18 0 0,1 0,22 Z" class="bubble" />
-    <text x="16" y="25">Have a great Friday! <tspan class="emoji">👋</tspan></text>
+    <text x="16" y="25">Have a great Saturday! <tspan class="emoji">👋</tspan></text>
   </g>
 </svg>
